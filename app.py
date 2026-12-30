@@ -14,7 +14,7 @@ st.set_page_config(
 )
 
 API_SOFT_LIMIT = 20
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "openai/gpt-oss-120b"
 DAILY_TOPICS = {
     "Robotics": "robotics",
     "BCI/Neurotech": "brain-computer interface OR neurotechnology",
